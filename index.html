@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Os Três Maiores Inventores da História</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .card-header {
+            background-color: #2a5298;
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .card-header h2 {
+            font-size: 1.5rem;
+        }
+
+        .card-header span {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            display: block;
+            margin-top: 0.2rem;
+        }
+
+        .card-body {
+            padding: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .card-body p {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        .card-body h3 {
+            font-size: 1.1rem;
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-body ul {
+            list-style-position: inside;
+            color: #444;
+        }
+
+        .card-body li {
+            margin-bottom: 0.4rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #1e3c72;
+            color: white;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Os Três Maiores Inventores</h1>
+        <p>Mentes brilhantes que moldaram o mundo moderno</p>
+    </header>
+
+    <main class="container">
+        <article class="card">
+            <div class="card-header">
+                <h2>Nikola Tesla</h2>
+                <span>(1856 – 1943)</span>
+            </div>
+            <div class="card-body">
+                <p>Pionseiro no campo do eletromagnetismo, Tesla revolucionou o uso da eletricidade no mundo inteiro.</p>
+                <h3>Principais Invenções:</h3>
+                <ul>
+                    <li>Sistema de Corrente Alternada (AC)</li>
+                    <li>Motor de Indução</li>
+                    <li>Bobina de Tesla</li>
+                    <li>Tecnologia de Rádio básica</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-header">
+                <h2>Leonardo da Vinci</h2>
+                <span>(1452 – 1519)</span>
+            </div>
+            <div class="card-body">
+                <p>Um gênio do Renascimento cujos esboços previram inventos séculos antes de serem construídos.</p>
+                <h3>Principais Conceitos/Invenções:</h3>
+                <ul>
+                    <li>Máquinas Voadoras (Ornitóptero)</li>
+                    <li>Conceito de Helicóptero e Parquedas</li>
+                    <li>Tanque de Guerra Blindado</li>
+                    <li>Sistemas de Engenharia Hidráulica</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="card-header">
+                <h2>Thomas Edison</h2>
+                <span>(1847 – 1931)</span>
+            </div>
+            <div class="card-body">
+                <p>Um dos inventores e empresários mais prolíficos da história, com mais de 1.000 patentes registradas.</p>
+                <h3>Principais Invenções:</h3>
+                <ul>
+                    <li>Lâmpada Incandescente Prática</li>
+                    <li>Fonógrafo (Gravador de Som)</li>
+                    <li>Cinetoscópio (Precursor do Cinema)</li>
+                    <li>Primeiro Laboratório Industrial</li>
+                </ul>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy;  Página Criada sobre Grandes Inventores</p>
+    </footer>
+
+</body>
+</html>
